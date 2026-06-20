@@ -1,0 +1,7 @@
+interface:
+  display_name: "Multi-Step Improvement Loop"
+  short_description: "Orchestrate multi-PR improvement threads"
+  default_prompt: "Use $multi-step-improvement-loop to break this problem into PRs and coordinate worker, reviewer, and merge threads."
+
+policy:
+  allow_implicit_invocation: true
